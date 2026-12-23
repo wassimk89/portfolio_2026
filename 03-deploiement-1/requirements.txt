@@ -1,0 +1,13 @@
+# Dépendances (Google Colab les fournit en grande partie ; les notebooks installent le reste)
+torch
+torchvision
+numpy
+pandas
+matplotlib
+pillow
+onnx
+onnxscript
+openvino          # pipeline CPU1
+tensorrt          # pipeline GPU1 (GPU NVIDIA)
+nvidia-ml-py      # mesure d'énergie GPU (NVML)
+reportlab         # génération du rapport PDF
